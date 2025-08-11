@@ -1,0 +1,101 @@
+osu file format v14
+
+[General]
+AudioFilename: audio.mp3
+AudioLeadIn: 0
+PreviewTime: -1
+Countdown: 0
+SampleSet: Normal
+StackLeniency: 0.7
+Mode: 0
+LetterboxInBreaks: 0
+WidescreenStoryboard: 1
+
+[Editor]
+DistanceSpacing: 1
+BeatDivisor: 16
+GridSize: 32
+TimelineZoom: 3.499999
+
+[Metadata]
+Title:Prelude to FINAL FANTASY XIII
+TitleUnicode:Prelude to FINAL FANTASY XIII
+Artist:Masashi Hamauzu
+ArtistUnicode:Masashi Hamauzu
+Creator:Paidasputas
+Version:insane 3a
+Source:Archieve.org
+Tags:v0.0.1
+BeatmapID:5113615
+BeatmapSetID:2162476
+
+[Difficulty]
+HPDrainRate:5
+CircleSize:5
+OverallDifficulty:5
+ApproachRate:5
+SliderMultiplier:1.4
+SliderTickRate:1
+
+[Events]
+//Background and Video events
+0,0,"ff floating city.png",0,0
+//Break Periods
+//Storyboard Layer 0 (Background)
+//Storyboard Layer 1 (Fail)
+//Storyboard Layer 2 (Pass)
+//Storyboard Layer 3 (Foreground)
+//Storyboard Layer 4 (Overlay)
+//Storyboard Sound Samples
+
+[TimingPoints]
+2,476.190476190476,4,1,0,100,1,0
+2,-100,4,1,0,100,0,0
+6317,-66.6666666666667,4,1,0,100,0,0
+
+
+[HitObjects]
+94,102,1013,1,0,0:0:0:0:
+306,161,1490,1,0,0:0:0:0:
+388,93,2263,1,0,0:0:0:0:
+231,87,2948,1,0,0:0:0:0:
+119,89,3871,1,0,0:0:0:0:
+98,227,4674,1,0,0:0:0:0:
+380,268,5478,1,0,0:0:0:0:
+425,175,6281,1,0,0:0:0:0:
+406,77,6966,1,0,0:0:0:0:
+218,83,7621,1,0,0:0:0:0:
+62,251,8246,1,0,0:0:0:0:
+231,368,9168,1,0,0:0:0:0:
+421,259,9793,1,0,0:0:0:0:
+313,144,10359,1,0,0:0:0:0:
+110,120,10894,1,0,0:0:0:0:
+126,204,11460,1,0,0:0:0:0:
+269,130,12501,5,0,0:0:0:0:
+185,138,12978,1,0,0:0:0:0:
+107,101,13543,1,0,0:0:0:0:
+179,75,14049,1,0,0:0:0:0:
+271,101,15001,5,0,0:0:0:0:
+328,162,15537,1,0,0:0:0:0:
+247,215,15984,1,0,0:0:0:0:
+111,175,16519,1,0,0:0:0:0:
+220,118,17055,1,0,0:0:0:0:
+419,146,17978,5,0,0:0:0:0:
+309,165,18632,1,0,0:0:0:0:
+122,186,19138,1,0,0:0:0:0:
+68,190,19644,1,0,0:0:0:0:
+253,151,20626,5,0,0:0:0:0:
+368,189,21103,1,0,0:0:0:0:
+384,78,21579,1,0,0:0:0:0:
+211,109,22353,5,0,0:0:0:0:
+105,167,22680,1,0,0:0:0:0:
+100,272,23037,1,0,0:0:0:0:
+344,154,23394,1,0,0:0:0:0:
+306,217,23811,1,0,0:0:0:0:
+202,132,24466,5,0,0:0:0:0:
+110,82,24793,1,0,0:0:0:0:
+438,68,25150,1,0,0:0:0:0:
+157,205,25567,1,0,0:0:0:0:
+381,199,26281,1,0,0:0:0:0:
+266,102,26668,1,0,0:0:0:0:
+126,217,27025,1,0,0:0:0:0:
